@@ -1,0 +1,33 @@
+{
+  "name": "kotonirina-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "format": "prettier --write src scripts vite.config.ts",
+    "build": "npm run check && vite build && vite build --ssr src/entry-server.tsx --outDir .ssr && node scripts/prerender.mjs && node scripts/verify.mjs",
+    "preview": "vite preview",
+    "test": "node scripts/verify.mjs",
+    "icons": "node scripts/prepare-icons.mjs",
+    "predev": "npm run icons",
+    "prebuild": "npm run icons"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "devicon": "2.18.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

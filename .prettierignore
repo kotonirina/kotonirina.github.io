@@ -1,0 +1,5 @@
+dist/
+.ssr/
+public/tech-icons/
+src/content/brand-assets.json
+package-lock.json
