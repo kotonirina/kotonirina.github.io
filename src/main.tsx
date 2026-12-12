@@ -1,0 +1,10 @@
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import { App } from './App';
+import type { Locale } from './content';
+import './styles/global.css';
+const lang: Locale = location.pathname.startsWith('/fr') ? 'fr' : 'en';
+document.documentElement.lang = lang;
+const root = document.getElementById('root');
+if (!root) throw new Error('Missing root');
+if (root.hasChildNodes()) hydrateRoot(root, <App lang={lang} />);
+else createRoot(root).render(<App lang={lang} />);

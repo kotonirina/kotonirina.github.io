@@ -1,0 +1,21 @@
+{
+  "amazonwebservices": "/tech-icons/amazonwebservices.svg",
+  "angular": "/tech-icons/angular.svg",
+  "django": "/tech-icons/django.svg",
+  "docker": "/tech-icons/docker.svg",
+  "fastapi": "/tech-icons/fastapi.svg",
+  "git": "/tech-icons/git.svg",
+  "gitlab": "/tech-icons/gitlab.svg",
+  "graphql": "/tech-icons/graphql.svg",
+  "jest": "/tech-icons/jest.svg",
+  "nestjs": "/tech-icons/nestjs.svg",
+  "nodejs": "/tech-icons/nodejs.svg",
+  "pandas": "/tech-icons/pandas.svg",
+  "playwright": "/tech-icons/playwright.svg",
+  "postgresql": "/tech-icons/postgresql.svg",
+  "pytest": "/tech-icons/pytest.svg",
+  "python": "/tech-icons/python.svg",
+  "react": "/tech-icons/react.svg",
+  "sonarqube": "/tech-icons/sonarqube.svg",
+  "typescript": "/tech-icons/typescript.svg"
+}

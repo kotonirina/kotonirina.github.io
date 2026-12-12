@@ -1,0 +1,304 @@
+{
+  "groups": [
+    {
+      "id": "backend",
+      "icon": "build",
+      "title": {
+        "en": "Backend engineering",
+        "fr": "Développement backend"
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "brand": "python",
+          "core": true
+        },
+        {
+          "name": "FastAPI",
+          "brand": "fastapi",
+          "core": true
+        },
+        {
+          "name": "Django",
+          "brand": "django",
+          "core": true
+        },
+        {
+          "name": "Flask",
+          "brand": "flask"
+        },
+        {
+          "name": "Node.js",
+          "brand": "nodejs",
+          "core": true
+        },
+        {
+          "name": "TypeScript",
+          "brand": "typescript",
+          "core": true
+        },
+        {
+          "name": "JavaScript",
+          "brand": "javascript"
+        },
+        {
+          "name": "Express",
+          "brand": "express"
+        },
+        {
+          "name": "NestJS",
+          "brand": "nestjs",
+          "core": true
+        },
+        {
+          "name": "Java",
+          "brand": "java"
+        },
+        {
+          "name": "Spring Boot",
+          "brand": "spring"
+        },
+        {
+          "name": "Quarkus",
+          "brand": "quarkus"
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "icon": "discover",
+      "title": {
+        "en": "Frontend engineering",
+        "fr": "Développement frontend"
+      },
+      "skills": [
+        {
+          "name": "React",
+          "brand": "react",
+          "core": true
+        },
+        {
+          "name": "Angular",
+          "brand": "angular",
+          "core": true
+        },
+        {
+          "name": "Next.js",
+          "brand": "nextjs"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "icon": "data",
+      "title": {
+        "en": "Data & persistence",
+        "fr": "Données et persistance"
+      },
+      "skills": [
+        {
+          "name": "PostgreSQL",
+          "brand": "postgresql",
+          "core": true
+        },
+        {
+          "name": "MongoDB",
+          "brand": "mongodb"
+        },
+        {
+          "name": "Redis",
+          "brand": "redis"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "icon": "network",
+      "title": {
+        "en": "Architecture & integration",
+        "fr": "Architecture et intégration"
+      },
+      "skills": [
+        {
+          "name": "REST",
+          "core": true
+        },
+        {
+          "name": "GraphQL",
+          "brand": "graphql",
+          "core": true
+        },
+        {
+          "name": "BPMN"
+        },
+        {
+          "name": "Camunda",
+          "brand": "camunda"
+        },
+        {
+          "name": "TOGAF"
+        },
+        {
+          "name": "Kafka",
+          "brand": "apachekafka"
+        },
+        {
+          "name": "RabbitMQ",
+          "brand": "rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "icon": "deliver",
+      "title": {
+        "en": "Cloud & DevOps",
+        "fr": "Cloud et DevOps"
+      },
+      "skills": [
+        {
+          "name": "Jenkins",
+          "brand": "jenkins"
+        },
+        {
+          "name": "GitLab CI/CD",
+          "brand": "gitlab",
+          "core": true
+        },
+        {
+          "name": "Docker",
+          "brand": "docker",
+          "core": true
+        },
+        {
+          "name": "OpenShift",
+          "brand": "redhatopenshift"
+        },
+        {
+          "name": "Kubernetes",
+          "brand": "kubernetes"
+        },
+        {
+          "name": "Ansible",
+          "brand": "ansible"
+        },
+        {
+          "name": "Terraform",
+          "brand": "terraform"
+        },
+        {
+          "name": "AWS",
+          "brand": "amazonwebservices",
+          "core": true
+        },
+        {
+          "name": "IBM Cloud",
+          "brand": "ibmcloud"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "icon": "verify",
+      "title": {
+        "en": "Quality & security",
+        "fr": "Qualité et sécurité"
+      },
+      "skills": [
+        {
+          "name": "Jest",
+          "brand": "jest",
+          "core": true
+        },
+        {
+          "name": "Pytest",
+          "brand": "pytest",
+          "core": true
+        },
+        {
+          "name": "SonarQube",
+          "brand": "sonarqube",
+          "core": true
+        },
+        {
+          "name": "Fortify",
+          "brand": "fortify"
+        },
+        {
+          "name": "Keycloak",
+          "brand": "keycloak"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "icon": "workflow",
+      "title": {
+        "en": "Data automation",
+        "fr": "Automatisation de données"
+      },
+      "skills": [
+        {
+          "name": "Playwright",
+          "brand": "playwright",
+          "core": true
+        },
+        {
+          "name": "Selenium",
+          "brand": "selenium"
+        },
+        {
+          "name": "Pandas",
+          "brand": "pandas",
+          "core": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "icon": "tools",
+      "title": {
+        "en": "Engineering toolkit",
+        "fr": "Outils du quotidien"
+      },
+      "skills": [
+        {
+          "name": "Git",
+          "brand": "git",
+          "core": true
+        },
+        {
+          "name": "Postman",
+          "brand": "postman"
+        },
+        {
+          "name": "Jira",
+          "brand": "jira"
+        }
+      ]
+    }
+  ],
+  "learning": [
+    {
+      "name": "LLM applications"
+    },
+    {
+      "name": "RAG"
+    },
+    {
+      "name": "AI agents"
+    },
+    {
+      "name": "MCP"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LangSmith"
+    }
+  ]
+}
