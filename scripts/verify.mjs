@@ -14,7 +14,7 @@ const MUST_CONTAIN = [
   'Digital Governance Unit',
   'TOGAF',
   'BPMN',
-  'kotonirinak@gmail.com',
+  'contact@kotonirina.dev',
 ];
 
 const sitemap = await readFile('dist/sitemap.xml', 'utf8');
