@@ -2,7 +2,7 @@ import { l } from './types';
 export const profile = {
   name: 'Kotonirina',
   role: l('Senior Full Stack Software Engineer', 'Ingénieur logiciel senior full stack'),
-  email: 'kotonirinak@gmail.com',
+  email: 'contact@kotonirina.dev',
   phone: '+33 7 60 99 35 05',
   github: 'https://github.com/kotonirina',
   linkedin: 'https://www.linkedin.com/in/kotonirina/',
